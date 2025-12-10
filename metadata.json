@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SupplyChainViz AI",
+  "description": "An intelligent dashboard that transforms raw supply chain Excel/CSV data into actionable visual insights using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
